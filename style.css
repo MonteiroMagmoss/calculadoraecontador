@@ -1,13 +1,37 @@
 body
 {
+    background-color: aquamarine;
     font-family: Arial, sans-serif;
     text-align: center;
-    padding: 50px;
+    padding: 150px;
 }
-#age-input
+#userNum1, #userNum2, #comeco, #fim
 {
     padding: 10px;
     font-size: 16px;
-    width: 100px;
+    width: 200px;
     margin-right: 10px;
+}
+#operator
+{
+    padding: 10px;
+    font-size: 16px;
+}
+button
+{
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+div
+{
+    color: black;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
 }

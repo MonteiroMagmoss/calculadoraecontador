@@ -7,10 +7,23 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Age Check</h1>
-    <p>How old you are?</p>
-    <input type="text" id="age-input">
-    <button id="check-button">Check</button>
+    <h1>Calculadora</h1>
+    <input type="text" id="userNum1" placeholder="Inserir primeiro numero">
+    <input type="text" id="userNum2" placeholder="Inserir segundo numero">
+    <select id="operator">
+        <option value="+">Adição +</option>
+        <option value="-">Subtração -</option>
+        <option value="*">Multiplicação x</option>
+        <option value="/">Divisão /</option>
+    </select><br><br>
+    <button id="calculate">Calcular</button>
+    <div id="result"></div><br>
+    <h1>Contador de Números</h1>
+    <input type="number" id="comeco" placeholder="Numero Inicial">
+    <input type="number" id="fim" placeholder="Numero Final"><br><br>
+    <button id="mostrar" onclick="gerarNumeros()">Mostrar</button>
+    <div id="output">Numero Pares</div>
+    <div id="output2">Numeros Impares</div>
     <script src="main.js"></script>
 </body>
 </html>
